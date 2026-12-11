@@ -16,22 +16,18 @@ export function StoreHeader({
   return (
     <header className="sticky top-0 z-40 w-full bg-[#0A0A0A]/90 backdrop-blur-md border-b border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
-        {/* Marca + Isotipo Prensa */}
+        {/* Marca + Logo real */}
         <a
           href="#top"
           className="flex items-center gap-2.5 sm:gap-3 group focus-visible:outline-2 focus-visible:outline-offset-4 rounded-lg"
           style={{ outlineColor: accentColor }}
         >
-          <span
-            className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center shrink-0 transition-transform duration-150 group-active:scale-95"
-            style={{ backgroundColor: accentColor, color: accentTextColor }}
-          >
-            <svg viewBox="0 0 36 36" fill="none" className="w-5 h-5 sm:w-6 sm:h-6">
-              <rect x="15" y="4" width="6" height="9" rx="1.5" fill="currentColor" />
-              <rect x="7" y="12" width="22" height="4.5" rx="2" fill="currentColor" />
-              <rect x="5" y="19.5" width="26" height="4" rx="2" fill="currentColor" />
-              <rect x="8" y="26.5" width="20" height="4.5" rx="2" fill="currentColor" />
-            </svg>
+          <span className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl overflow-hidden flex items-center justify-center shrink-0 bg-[#141414] border border-white/10 p-1 transition-transform duration-150 group-active:scale-95">
+            <img
+              src="/favicon.svg?v=2"
+              alt={storeName}
+              className="w-full h-full object-contain"
+            />
           </span>
           <div className="flex flex-col">
             <span className="font-display text-sm sm:text-lg uppercase tracking-tight text-[#F5F5F0] leading-none">

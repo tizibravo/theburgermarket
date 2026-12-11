@@ -31,30 +31,18 @@ export function IntroLoader({
           className="fixed inset-0 z-50 pointer-events-none bg-[#0A0A0A] flex flex-col items-center justify-center border-b-4"
           style={{ borderColor: accentColor }}
         >
-          {/* Sello isotipo prensa */}
           <motion.div
             initial={{ scale: 1.18, opacity: 0, y: -18 }}
             animate={{ scale: 1, opacity: 1, y: 0 }}
             transition={{ type: 'spring', stiffness: 460, damping: 28 }}
-            className="flex flex-col items-center gap-3 px-6 text-center"
+            className="flex flex-col items-center gap-3.5 px-6 text-center"
           >
-            <div
-              className="w-16 h-16 rounded-2xl flex items-center justify-center shadow-lg"
-              style={{ backgroundColor: accentColor }}
-            >
-              <svg
-                viewBox="0 0 36 36"
-                fill="none"
-                className="w-9 h-9 text-[#0A0A0A]"
-              >
-                {/* Prensa superior */}
-                <rect x="15" y="4" width="6" height="9" rx="1.5" fill="currentColor" />
-                <rect x="7" y="12" width="22" height="4.5" rx="2" fill="currentColor" />
-                {/* Patty smashed */}
-                <rect x="5" y="19.5" width="26" height="4" rx="2" fill="currentColor" />
-                {/* Base plancha */}
-                <rect x="8" y="26.5" width="20" height="4.5" rx="2" fill="currentColor" />
-              </svg>
+            <div className="w-20 h-20 rounded-2xl overflow-hidden flex items-center justify-center shadow-2xl bg-[#141414] border border-white/10 p-1.5">
+              <img
+                src="/favicon.svg?v=2"
+                alt={storeName}
+                className="w-full h-full object-contain"
+              />
             </div>
             <span className="font-display text-lg sm:text-xl tracking-tight uppercase text-[#F5F5F0]">
               {storeName}
