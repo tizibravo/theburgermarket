@@ -32,14 +32,14 @@ export function IntroLoader({
           style={{ borderColor: accentColor }}
         >
           <motion.div
-            initial={{ scale: 1.18, opacity: 0, y: -18 }}
+            initial={{ scale: 1.15, opacity: 0, y: -16 }}
             animate={{ scale: 1, opacity: 1, y: 0 }}
             transition={{ type: 'spring', stiffness: 460, damping: 28 }}
-            className="flex flex-col items-center gap-3.5 px-6 text-center"
+            className="flex flex-col items-center gap-4 px-6 text-center"
           >
-            <div className="w-20 h-20 rounded-2xl overflow-hidden flex items-center justify-center shadow-2xl bg-[#141414] border border-white/10 p-1.5">
+            <div className="w-28 h-28 rounded-3xl overflow-hidden flex items-center justify-center shadow-2xl bg-white p-2 border-2 border-[#FFC700]">
               <img
-                src="/favicon.svg?v=2"
+                src="/logo.jpg"
                 alt={storeName}
                 className="w-full h-full object-contain"
               />

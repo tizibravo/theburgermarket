@@ -22,9 +22,9 @@ export function StoreHeader({
           className="flex items-center gap-2.5 sm:gap-3 group focus-visible:outline-2 focus-visible:outline-offset-4 rounded-lg"
           style={{ outlineColor: accentColor }}
         >
-          <span className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl overflow-hidden flex items-center justify-center shrink-0 bg-[#141414] border border-white/10 p-1 transition-transform duration-150 group-active:scale-95">
+          <span className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl overflow-hidden flex items-center justify-center shrink-0 bg-white p-0.5 border border-white/20 transition-transform duration-150 group-active:scale-95">
             <img
-              src="/favicon.svg?v=2"
+              src="/logo.jpg"
               alt={storeName}
               className="w-full h-full object-contain"
             />
@@ -49,22 +49,13 @@ export function StoreHeader({
           aria-label="Navegación principal"
           className="hidden md:flex items-center gap-8 text-sm font-bold text-neutral-300"
         >
-          <a
-            href="#menu"
-            className="hover:text-white transition-colors py-2"
-          >
+          <a href="#menu" className="hover:text-white transition-colors py-2">
             Menú
           </a>
-          <a
-            href="#la-plancha"
-            className="hover:text-white transition-colors py-2"
-          >
+          <a href="#la-plancha" className="hover:text-white transition-colors py-2">
             La Plancha
           </a>
-          <a
-            href="#ubicacion"
-            className="hover:text-white transition-colors py-2"
-          >
+          <a href="#ubicacion" className="hover:text-white transition-colors py-2">
             Local y Horarios
           </a>
         </nav>
